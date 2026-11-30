@@ -83,16 +83,19 @@ img { display: block; max-width: 100%; }
 .process__head h2 { max-width: 14em; }
 .process__head p { color: #c3cedb; font-size: clamp(17px, 1.35vw, 21px); text-wrap: pretty; }
 .cradle { height: min(clamp(260px, 32vw, 460px), 54svh); margin: clamp(32px, 3.4vw, 60px) 0 14px; }
-.cradle svg { width: 100%; height: 100%; overflow: visible; display: block; }
-.cradle .beam { stroke: var(--steel); stroke-width: 8; stroke-linecap: round; }
-.cradle .wire { stroke: var(--steel); stroke-width: 2; fill: none; }
-.cradle .ball { cursor: grab; touch-action: none; }
-.cradle__hint { margin: 0 0 clamp(28px, 3vw, 44px); text-align: center; font-size: 15px; color: #a9b6c6; }
+.cradle { position: relative; user-select: none; -webkit-user-select: none; }
+.cradle__defs { position: absolute; }
+.cradle .beam { position: absolute; height: 8px; border-radius: 8px; background: linear-gradient(#a3b4c8, #6f849e); z-index: 2; }
+.cradle .hang { position: absolute; width: 0; height: 0; transform-origin: 0 0; will-change: transform; pointer-events: none; }
+.cradle .wire { position: absolute; left: -1px; top: 0; width: 2px; background: linear-gradient(#6f849e, #a9b8c9); }
+.cradle .ball { position: absolute; border-radius: 50%; cursor: grab; touch-action: none; pointer-events: auto; }
+.cradle .ball svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; pointer-events: none; overflow: visible; }
+.cradle .glow { opacity: 0; will-change: opacity; }
 .cradle.is-held .ball { cursor: grabbing; }
-.cradle .glow { fill: var(--teal); opacity: 0; }
-.cradle .ico { fill: none; stroke: var(--navy); stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; pointer-events: none; }
+.cradle__hint { margin: 0 0 clamp(28px, 3vw, 44px); text-align: center; font-size: 15px; color: #a9b6c6; }
 .steps { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 28px; }
-.steps li { padding-top: 18px; border-top: 3px solid color-mix(in srgb, var(--teal) calc(var(--heat, 0) * 100%), #3a4a62); }
+.steps li { position: relative; padding-top: 18px; border-top: 3px solid #3a4a62; }
+.steps i { position: absolute; inset: -3px 0 auto; height: 3px; background: var(--teal); opacity: 0; will-change: opacity; }
 .steps h3 { font-size: 20px; font-weight: 600; letter-spacing: -.02em; line-height: 1.2; }
 .steps p { margin-top: 8px; font-size: 16px; line-height: 1.5; color: #c3cedb; }
 
