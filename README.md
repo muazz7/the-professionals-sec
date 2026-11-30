@@ -20,3 +20,4 @@ Social links stay hidden until a URL is added. Project previews are `assets/work
 
 Visitors with reduced motion get a still pendulum.
 Three.js r147 (MIT) and Inter (OFL) are bundled locally.
+The five pictures in the process balls (`assets/process/`) are original 3D renders made for this site.

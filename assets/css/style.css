@@ -84,12 +84,11 @@ img { display: block; max-width: 100%; }
 .process__head p { color: #c3cedb; font-size: clamp(17px, 1.35vw, 21px); text-wrap: pretty; }
 .cradle { height: min(clamp(260px, 32vw, 460px), 54svh); margin: clamp(32px, 3.4vw, 60px) 0 14px; }
 .cradle { position: relative; user-select: none; -webkit-user-select: none; }
-.cradle__defs { position: absolute; }
 .cradle .beam { position: absolute; height: 8px; border-radius: 8px; background: linear-gradient(#a3b4c8, #6f849e); z-index: 2; }
 .cradle .hang { position: absolute; width: 0; height: 0; transform-origin: 0 0; will-change: transform; pointer-events: none; }
 .cradle .wire { position: absolute; left: -1px; top: 0; width: 2px; background: linear-gradient(#6f849e, #a9b8c9); }
 .cradle .ball { position: absolute; border-radius: 50%; cursor: grab; touch-action: none; pointer-events: auto; }
-.cradle .ball svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; pointer-events: none; overflow: visible; }
+.cradle .ball img { position: absolute; inset: 0; width: 100%; height: 100%; display: block; pointer-events: none; }
 .cradle .glow { opacity: 0; will-change: opacity; }
 .cradle.is-held .ball { cursor: grabbing; }
 .cradle__hint { margin: 0 0 clamp(28px, 3vw, 44px); text-align: center; font-size: 15px; color: #a9b6c6; }
